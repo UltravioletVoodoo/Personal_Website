@@ -71,4 +71,11 @@ export const gameProjects = [
     href: "https://emanaretne.itch.io/requiem-of-the-rift",
     src: "/static/img/RequiemOfTheRift.png",
   },
+  {
+    name: "Arena Commanders",
+    description:
+      "A 1v1 tactical battle management game focusing on realism and simultaneity of events.",
+    href: "https://arenacommanders.jonbezeau.dev",
+    src: "/static/img/arenaCommanders.png",
+  },
 ];
