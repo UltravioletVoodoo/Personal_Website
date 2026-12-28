@@ -2,20 +2,20 @@ import { Project } from "./project";
 import style from "../styles/projectContainer.module.css";
 import { ContentSection } from "./contentSection";
 
-export function ProjectContainer(props) {
-  const { title, textSections, projects } = props;
-
+export function ProjectContainer({ title, textSections, projects }) {
   return (
     <ContentSection title={title} textSections={textSections}>
       <div className={style.projects}>
-        {projects.map((project, index) => (
+        {projects.map((project) => (
           <Project
+            key={project.name}
             name={project.name}
             desc={project.description}
             btnLink={project.href}
             imgSrc={project.src}
-            key={`${title}-photo-${index}`}
-          ></Project>
+            imgWidth={project.width}
+            imgHeight={project.height}
+          />
         ))}
       </div>
     </ContentSection>

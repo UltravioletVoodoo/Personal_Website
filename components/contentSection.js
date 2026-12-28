@@ -1,19 +1,17 @@
 import style from "../styles/contentSection.module.css";
 
-export function ContentSection(props) {
-  const { title, textSections, children } = props;
-
+export function ContentSection({ title, textSections, children }) {
   return (
-    <div className={style.contentSection}>
-      <h3 className={style.title}>{title}</h3>
+    <section className={style.contentSection}>
+      <h2 className={style.title}>{title}</h2>
       <div>
-        {textSections.map((textSection, index) => (
-          <p key={`textSection-${index}`} className={style.text}>
+        {textSections.map((textSection) => (
+          <p key={textSection} className={style.text}>
             {textSection}
           </p>
         ))}
       </div>
       <div>{children}</div>
-    </div>
+    </section>
   );
 }

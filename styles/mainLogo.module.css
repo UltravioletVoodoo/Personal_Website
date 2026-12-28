@@ -1,21 +1,24 @@
 .logoAboutContainer {
-    position: relative;
-    height: 75vh;
+  position: relative;
+  height: 75vh;
 }
 .mainLogo {
-    height: 60%;
-    width: 100%;
-    margin: 0 auto;
-    transform: scale(-1,1);
+  height: 60%;
+  width: 100%;
+  margin: 0 auto;
+  transform: scale(-1, 1);
+}
+.myName {
+  font-size: 1.17em;
 }
 @media only screen and (min-width: 700px) {
-    .mainLogo {
-        height: 100%;       
-    }
-    .myName {
-        top: 0%;
-        left: 50%;
-        transform: translateX(-50%);
-        position: absolute;
-    }
+  .mainLogo {
+    height: 100%;
+  }
+  .myName {
+    top: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+  }
 }

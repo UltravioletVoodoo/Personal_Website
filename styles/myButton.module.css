@@ -1,7 +1,15 @@
 .myButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
   width: 100px;
   height: 30px;
+  font-family: inherit;
+  font-size: 0.8333rem;
   font-weight: bold;
+  color: black;
+  text-decoration: none;
   background-color: white;
   border: 1px solid gray;
   border-radius: 2px;

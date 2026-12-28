@@ -1,3 +1,8 @@
+.logoLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
 .miniLogo {
   width: 32px;
   cursor: pointer;
@@ -10,7 +15,7 @@
 }
 .spinAnimation {
   animation-name: spin;
-  animation-duration: 1s;
+  animation-duration: 700ms;
 }
 @keyframes spin {
   0% {
@@ -18,5 +23,13 @@
   }
   100% {
     transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .miniLogo {
+    transition: none;
+  }
+  .spinAnimation {
+    animation: none;
   }
 }

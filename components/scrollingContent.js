@@ -1,6 +1,5 @@
 import style from "../styles/scrollingContent.module.css";
 
-export function ScrollingContent(props) {
-  const { children } = props;
-  return <div className={style.scrollingContent}>{children}</div>;
+export function ScrollingContent({ children }) {
+  return <main className={style.scrollingContent}>{children}</main>;
 }

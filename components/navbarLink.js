@@ -1,16 +1,20 @@
-import { useMemo } from "react";
+import Link from "next/link";
 import style from "../styles/navbarLink.module.css";
 
-export function NavbarLink(props) {
-  const { text, href, newTab = false, rightAlign = false } = props;
+export function NavbarLink({ text, href, newTab = false, rightAlign = false }) {
+  const className = `${style.link}${rightAlign ? ` ${style.right}` : ""}`;
 
-  const className = useMemo(() => {
-    return `${style.link} ${rightAlign ? style.right : ""}`;
-  }, [rightAlign]);
+  if (newTab) {
+    return (
+      <a className={className} href={href} target="_blank" rel="noopener noreferrer">
+        {text}
+      </a>
+    );
+  }
 
   return (
-    <a className={className} href={href} target={newTab ? "_blank" : undefined}>
+    <Link className={className} href={href}>
       {text}
-    </a>
+    </Link>
   );
 }
